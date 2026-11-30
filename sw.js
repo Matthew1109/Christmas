@@ -1,10 +1,10 @@
 // BUILD_ID is replaced with a timestamp at build time (see vite.config.ts), so sw.js
 // changes byte-for-byte on every deploy and browsers detect the new version.
-const BUILD_ID = '1796021396411';
+const BUILD_ID = '1796022317002';
 const CACHE = 'christmas-' + BUILD_ID;
 
 self.addEventListener('install', (e) => {
-  self.skipWaiting();
+  // No skipWaiting here: the page asks for activation (SKIP_WAITING) when the user taps Reload.
   // Pre-cache the shell so the app works offline after the first load.
   e.waitUntil(
     caches.open(CACHE).then((c) =>
@@ -56,4 +56,8 @@ self.addEventListener('fetch', (e) => {
       })
       .catch(() => caches.match(req).then((hit) => hit || caches.match('./')))
   );
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
