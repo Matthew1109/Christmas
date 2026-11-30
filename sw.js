@@ -1,6 +1,6 @@
 // BUILD_ID is replaced with a timestamp at build time (see vite.config.ts), so sw.js
 // changes byte-for-byte on every deploy and browsers detect the new version.
-const BUILD_ID = '1796072045814';
+const BUILD_ID = '1796072485240';
 const CACHE = 'christmas-' + BUILD_ID;
 
 self.addEventListener('install', (e) => {
@@ -25,6 +25,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || !req.url.startsWith(self.location.origin)) return;
+  if (new URL(req.url).pathname.includes('/icons/')) return; // icons always come straight from the network
   if (req.headers.has('range')) return; // let audio/video stream normally
 
   const isHashedAsset = new URL(req.url).pathname.includes('/assets/');
