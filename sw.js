@@ -1,6 +1,6 @@
 // BUILD_ID is replaced with a timestamp at build time (see vite.config.ts), so sw.js
 // changes byte-for-byte on every deploy and browsers detect the new version.
-const BUILD_ID = '1797343604194';
+const BUILD_ID = '1797347007599';
 const CACHE = 'christmas-' + BUILD_ID;
 
 self.addEventListener('install', (e) => {
