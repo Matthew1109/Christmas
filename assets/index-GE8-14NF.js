@@ -154,7 +154,7 @@ Henno b our Bali trip was amazing and I kept looking back at our album (and I ju
 
 Your travel buddy, Matthew
 December 15, 2026
-10 days until Christmas!`,"2026-12-16":`[Dear Jettie,
+10 days until Christmas!`,"2026-12-16":`Dear Jettie,
 
 Bello b today’s special is christmas tape tape you always use some cute tapes for sticking photos and letters so I got this christmasy tape with cute bear bear and christmas tree on it for you :p maybe you can use it to stick photos or polaroids onto your diary hehe I also looked for christmas stampss but couldn’t findd get you next time if I see :p also I got a mini surprise gift other than the tape let me give it to u next time we see :3
 
