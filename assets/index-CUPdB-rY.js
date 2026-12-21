@@ -184,7 +184,7 @@ Today’s special is mini christmas bear bears! I remember your house had a pret
 
 Your bearbear, Matthew
 December 21, 2026
-4 days until Christmas!`,"2026-12-22":"[PLACEHOLDER letter for 2026-12-22]","2026-12-23":"[PLACEHOLDER letter for 2026-12-23]","2026-12-24":"[PLACEHOLDER letter for 2026-12-24]","2026-12-25":"[PLACEHOLDER letter for 2026-12-25]"},Em={"2026-12-01":"songs","2026-12-06":"quiz","2026-12-07":"emoji","2026-12-10":"jigsaw","2026-12-13":"sounds","2026-12-15":"bucket","2026-12-17":"mtr"},Kw=`<!doctype html><html><head><meta charset="utf-8">
+4 days until Christmas!`,"2026-12-22":"[PLACEHOLDER letter for 2026-12-22]","2026-12-23":"[PLACEHOLDER letter for 2026-12-23]","2026-12-24":"[PLACEHOLDER letter for 2026-12-24]","2026-12-25":"[PLACEHOLDER letter for 2026-12-25]"},Em={"2026-12-01":"songs","2026-12-06":"quiz","2026-12-07":"emoji","2026-12-10":"jigsaw","2026-12-13":"sounds","2026-12-15":"bucket","2026-12-17":"mtr","2026-12-19":"wish"},Kw=`<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><base target="_blank">
 <style>html,body{margin:0;padding:0;background:transparent}</style></head><body>
 <script src="https://widgets.embeddable.co/sdk/latest/embeddable.js" defer><\/script>
