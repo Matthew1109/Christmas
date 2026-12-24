@@ -196,7 +196,25 @@ Today’s special is ice cream dateee sunfu sai bb for finishing osler! You are 
 
 Lovelove, Matthew
 December 22, 2026
-3 days until Christmas!`,"2026-12-23":"[PLACEHOLDER letter for 2026-12-23]","2026-12-24":"[PLACEHOLDER letter for 2026-12-24]","2026-12-25":"[PLACEHOLDER letter for 2026-12-25]"},Em={"2026-12-01":"songs","2026-12-06":"quiz","2026-12-07":"emoji","2026-12-10":"jigsaw","2026-12-13":"sounds","2026-12-15":"bucket","2026-12-17":"mtr","2026-12-19":"wish","2026-12-20":"guitar"},Kw=`<!doctype html><html><head><meta charset="utf-8">
+3 days until Christmas!`,"2026-12-23":`Dear Jettie,
+
+Today’s special is christmas chocolateee I got this for you in a mini central christmasy shop hehe the art style of the packaging is so cuteee so I got u I hope its yummy! I miss you a lot we havent been seeing each other a lot these days coz of exams but lets hang out more after my osler!! Can’t wait to go camping and eat good food and go beach beach with you :3
+
+Miss hanging out with Jettie geh Matthew
+December 23, 2026
+2 days until Christmas!`,"2026-12-24":`Dear Jettie,
+
+Today’s special is color hunt challenge! Since seeing this in the instagram reels I’ve been wanting to do this with you for a looong time and what’s a better time to do this than christmas eve! Lets see who can get the most creative and aesthetic picture collage, winner gets a kiss :pp
+
+Muahmuah, Matthew
+December 24, 2026
+1 day until Christmas!`,"2026-12-25":`Dear Jettie,
+  
+Its finally Christmas and this advent has come to an endd I hope you liked my surprises along the way and I am sorry that some of them were not punctual I tried my besttt :p It was not easy making this but seeing your smile when opening each day makes me happy and makes everything worth it ❤️ Today’s special will be revealed at the gift unboxing session at your home haha (hint: I mentioned this to you before :p) Merry Christmas siu bb🎄
+
+I love you Jettie, Matthew
+December 25, 2026
+Merry Christmas!!!!!`},Em={"2026-12-01":"songs","2026-12-06":"quiz","2026-12-07":"emoji","2026-12-10":"jigsaw","2026-12-13":"sounds","2026-12-15":"bucket","2026-12-17":"mtr","2026-12-19":"wish","2026-12-20":"guitar"},Kw=`<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><base target="_blank">
 <style>html,body{margin:0;padding:0;background:transparent}</style></head><body>
 <script src="https://widgets.embeddable.co/sdk/latest/embeddable.js" defer><\/script>
